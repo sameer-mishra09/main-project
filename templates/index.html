@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Shortener</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>URL Shortener 🔗</h1>
+        <p>Enter a long URL to make it short and sweet!</p>
+        <form id="url-form">
+            <input type="url" id="url-input" placeholder="https://example.com/very/long/url" required>
+            <button type="submit">Shorten</button>
+        </form>
+
+        <div id="result-container" class="hidden">
+            <p>Your shortened URL:</p>
+            <a href="" id="short-url" target="_blank"></a>
+        </div>
+
+        <a href="/history" class="history-link">View Recent Activity</a>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

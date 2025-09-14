@@ -1,0 +1,78 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recent Activity - URL Shortener</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Recent Activity 📜</h1>
+        <p>Here are the last 10 links you've created.</p>
+
+        <table id="history-table">
+            <thead>
+                <tr>
+                    <th>Original URL</th>
+                    <th>Short URL</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for link in links %}
+                <tr>
+                    <td title="{{ link.long_url }}">
+                    <td><a href="{{ link.long_url }}" target="_blank">{{ link.long_url }}</a></td>
+                    <td><a href="{{ link.short_url }}" target="_blank">{{ link.short_url }}</a></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        
+        <a href="/" class="home-link">Back to Home</a>
+    </div>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recent Activity - URL Shortener</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Recent Activity 📜</h1>
+        <p>Here are the last 10 links you've created.</p>
+
+        <table id="history-table">
+            <thead>
+                <tr>
+                    <th>Original URL</th>
+                    <th>Short URL</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for link in links %}
+                <tr>
+                    <td title="{{ link.long_url }}">
+                        <a href="{{ link.long_url }}" target="_blank">{{ link.long_url }}</a>
+                    </td>
+                    <td>
+                        <a href="{{ link.short_url }}" target="_blank">{{ link.short_url }}</a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        
+        <a href="/" class="home-link">Back to Home</a>
+    </div>
+
+</body>
+</html>
